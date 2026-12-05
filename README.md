@@ -4,6 +4,8 @@
 
 Zero dependencies. Node 18 or newer. 17 tests.
 
+[![tests](https://github.com/gamal215/ghirbal/actions/workflows/test.yml/badge.svg)](https://github.com/gamal215/ghirbal/actions/workflows/test.yml)
+
 ```js
 import { normalizeArabic, searchLines, highlight } from 'ghirbal';
 
