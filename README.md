@@ -146,6 +146,14 @@ node bin/ghirbal.mjs search "انما الاعمال" ./content
 
 الشرح الكامل: [README.md](README.md)
 
+## From a CDN, without npm
+
+jsDelivr serves this repo directly, so you can use it without cloning:
+
+```js
+import { normalizeArabic } from 'https://cdn.jsdelivr.net/gh/gamal215/ghirbal@main/src/index.mjs';
+```
+
 ## License
 
 MIT. © جمال أيمن · Gamal Ayman
