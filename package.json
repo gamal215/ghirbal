@@ -1,0 +1,21 @@
+{
+  "name": "ghirbal",
+  "version": "1.0.0",
+  "description": "غربال — Arabic text normalization and search: hamza forms, tatweel, diacritics, Arabic-Indic digits, typo tolerance and match offsets. Zero dependencies.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./normalize": "./src/normalize.mjs",
+    "./search": "./src/search.mjs"
+  },
+  "bin": { "ghirbal": "bin/ghirbal.mjs" },
+  "files": ["src", "bin", "README.md", "README.ar.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["arabic", "nlp", "normalization", "search", "diacritics", "tashkeel", "hamza", "tatweel", "full-text-search", "arabic-nlp"],
+  "author": "Gamal Ayman",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
