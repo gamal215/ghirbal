@@ -1,5 +1,9 @@
 # Ghirbal · غربال
 
+> **In the browser, or citing this?** [tajreed](https://github.com/gamal215/tajreed) is the browser package: a `dist/` bundle, a demo page, and a citable DOI. Ghirbal is the npm/Node one. Use tajreed in a `<script>` tag, ghirbal in Node.
+>
+> **للمتصفّح أم للاستشهاد؟** [تجريد](https://github.com/gamal215/tajreed) هو نسخة المتصفّح: ملف `dist/` وعرض تجريبي وDOI للاستشهاد. غربال هو نسخة npm/Node. استخدم تجريد داخل `<script>`، وغربال في Node.
+
 **Arabic text normalization and search, in one small package.** Fold hamza forms, alef variants and yeh, drop diacritics and tatweel, turn Arabic-Indic digits into ASCII, and search Arabic text the way readers expect: `إنما`, `انما` and `إِنَّمَا` are the same word, and a one-letter typo still finds the line.
 
 Zero dependencies. Node 18 or newer. 17 tests.
