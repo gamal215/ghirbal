@@ -96,6 +96,14 @@ node bin/ghirbal.mjs similar "الرحمن" "الرحمان"
 - **مفيش صرف ولا إعراب ولا قاموس تصحيح.** تحمّل الخطأ مسافة تعديل عادية على الكلمات المطبّعة.
 - **مفيش bidi ولا تشكيل حروف للعرض.** دي مسألة عرض؛ المكتبة بتشتغل على النص المنطقي.
 
+## من CDN بدون npm
+
+jsDelivr يقدّم المستودع مباشرة، بلا استنساخ:
+
+```js
+import { normalizeArabic } from 'https://cdn.jsdelivr.net/gh/gamal215/ghirbal@main/src/index.mjs';
+```
+
 ## الرخصة
 
 MIT — © جمال أيمن
