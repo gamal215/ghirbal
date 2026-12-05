@@ -1,5 +1,7 @@
 # Ghirbal · غربال
 
+> Part of a set of small, dependency-free Arabic tools: **[أدوات عربية](https://gamal215.github.io/arabic-tools/)**.
+
 > **In the browser, or citing this?** [tajreed](https://github.com/gamal215/tajreed) is the browser package: a `dist/` bundle, a demo page, and a citable DOI. Ghirbal is the npm/Node one. Use tajreed in a `<script>` tag, ghirbal in Node.
 >
 > **للمتصفّح أم للاستشهاد؟** [تجريد](https://github.com/gamal215/tajreed) هو نسخة المتصفّح: ملف `dist/` وعرض تجريبي وDOI للاستشهاد. غربال هو نسخة npm/Node. استخدم تجريد داخل `<script>`، وغربال في Node.
